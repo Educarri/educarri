@@ -1,29 +1,19 @@
-# 🚀 Carrizo Eduardo
-**Frontend Developer en formación** | HTML, CSS, JavaScript → React
+# 👋 Eduardo Carrizo
 
-Apasionado por crear experiencias web intuitivas y funcionales. 
-Actualmente perfeccionando mis habilidades en frontend con JavaScript vanilla 
-y preparándome para dar el salto a React.
+**Técnico Universitario en Programación (UTN) · Estudiante de Ingeniería en Computación**
 
-## 🛠️ Stack Actual
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+15+ años en soporte y análisis de aplicaciones críticas (Red Link, Novomatic).
+Hoy combino esa experiencia con desarrollo: integraciones con APIs REST, automatización e IA aplicada.
 
-## 📚 Próximamente
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+### 🛠️ Stack
+TypeScript · JavaScript · Node.js · React · Next.js · Python · FastAPI · SQL (Oracle, PostgreSQL) · Prisma · Cypress · Linux · Git
 
-<!--
-**Educarri/educarri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Proyectos destacados
+- **Lean Barber**: sistema de reservas online (Next.js, TypeScript, PostgreSQL, Google OAuth)
+- **Luna Portal**: portal de clientes (FastAPI, PostgreSQL)
+- **Prode Mundial 2026**: app full stack con ranking en tiempo real (React, Node.js, JWT)
 
-Here are some ideas to get you started:
+### 🤖 IA
+4 insignias de Google Cloud en agentes de IA con Gemini y ADK · [Credly](https://www.credly.com/users/eduardo-carrizo)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://www.linkedin.com/in/carrizo-eduardo) · [Portfolio](https://carrizoeduardo.netlify.app)
